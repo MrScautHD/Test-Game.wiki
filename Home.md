@@ -1,8 +1,8 @@
 <p align="center" style="margin-bottom: 0px !important;">
-  <img width="200" src="https://cdn.discordapp.com/attachments/921462744782372904/1048911188941090816/logo.png" alt="Logo" align="center">
+  <img width="512" src="https://cdn.discordapp.com/attachments/1023302205031321690/1092469232484225105/logobanner.png" alt="Logo" align="center">
 </p>
 
-Welcome to the Project-Future wiki!🎉
+Welcome to the Stellution wiki!🎉
 ===========================
 We are working on an **"Open world, story, pixel art, 3D, blockbench style, multiplayer"** game!
 This project is a hobby project and born with the dead of **"Beyond-Earth"**.
